@@ -34,11 +34,12 @@
   <h2>How data is used</h2>
   <p>Data is used only to upload the owner's videos, apply thumbnails and playlists, and check that uploads finished correctly.</p>
 
-  <h2>Storage</h2>
+  <h2>Storage, retention and deletion</h2>
   <ul>
     <li>The Google sign-in token is stored only on the owner's personal computer.</li>
     <li>A local log keeps the IDs, titles and publish times of the owner's own uploads.</li>
     <li>Nothing is sent to any server other than Google's YouTube API.</li>
+    <li>Deletion: revoking access (below) or deleting the local token file and log removes all data the tool holds. Stored YouTube API data is not kept longer than needed; the local log can be deleted at any time.</li>
   </ul>
 
   <h2>Sharing</h2>
@@ -53,7 +54,7 @@
   <h2>Contact</h2>
   <p>Questions: open an issue in this site's GitHub repository.</p>
 
-  <footer><a href="./">yt-uploader home</a></footer>
+  <footer><a href="./">yt-uploader home</a> · <a href="terms.html">Terms of Service</a></footer>
 </main>
 </body>
 </html>
