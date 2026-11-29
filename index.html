@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yt-uploader</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#5f6368; --line:#e3e3e3; --link:#1a5fb4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --fg:#ececec; --muted:#a0a0a0; --line:#2c2c2c; --link:#8ab4f8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system, "Segoe UI", "Noto Sans KR", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  p, li { color:var(--fg); }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  a { color:var(--link); }
+  footer { border-top:1px solid var(--line); margin-top:40px; padding-top:16px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>yt-uploader</h1>
+  <p class="sub">A private upload tool for the owner's own YouTube channels.</p>
+
+  <h2>What it is</h2>
+  <p>yt-uploader is a command-line tool that runs only on the channel owner's personal computer. It uploads finished videos to the owner's own YouTube channels and sets the scheduled publish time, custom thumbnail, playlist and AI-generated-content disclosure.</p>
+
+  <h2>Who uses it</h2>
+  <p>Only the channel owner. It is not distributed, sold, or offered to anyone else, and it never signs in to other people's accounts.</p>
+
+  <h2>YouTube API Services used</h2>
+  <ul>
+    <li><code>videos.insert</code>: upload a video as private with a scheduled <code>publishAt</code> time</li>
+    <li><code>thumbnails.set</code>: apply the custom thumbnail</li>
+    <li><code>playlistItems.insert</code>: add the video to the owner's own playlist</li>
+    <li><code>channels.list</code>, <code>videos.list</code>, <code>playlistItems.list</code> (mine=true): confirm the correct channel and check processing status</li>
+  </ul>
+  <p>By using yt-uploader, the owner agrees to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+  <h2>Privacy</h2>
+  <p>See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>yt-uploader · personal tool · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
